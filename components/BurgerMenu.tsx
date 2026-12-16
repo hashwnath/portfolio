@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { SECTIONS, SectionConfig } from '@/hooks/useScrollSequence';
 
 interface BurgerMenuProps {
@@ -10,7 +10,7 @@ interface BurgerMenuProps {
 interface NavItem {
     id: string;
     name: string;
-    icon: JSX.Element;
+    icon: ReactNode;
     isGroup?: boolean;
     children?: { id: string; name: string }[];
 }
