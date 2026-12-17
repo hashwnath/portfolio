@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 
 export const FRAMES_PER_SECTION = 40;
-export const TOTAL_SECTIONS = 8;
+export const TOTAL_SECTIONS = 9;
 export const TOTAL_FRAMES = FRAMES_PER_SECTION * TOTAL_SECTIONS;
 
 export interface SectionConfig {
@@ -15,16 +15,18 @@ export interface SectionConfig {
     frameCount: number;
 }
 
-// 8 Sections mapped to 7 frame folders
+// 9 Sections mapped to 8 frame folders
+const SECTION_STEP = 1 / TOTAL_SECTIONS;
 export const SECTIONS: SectionConfig[] = [
-    { id: 'hero', name: 'Hero', folder: 'A_hero', startProgress: 0, endProgress: 0.125, frameCount: 40 },
-    { id: 'about', name: 'About', folder: 'G_avatar', startProgress: 0.125, endProgress: 0.25, frameCount: 40 },
-    { id: 'experience', name: 'Experience', folder: 'B_experience', startProgress: 0.25, endProgress: 0.375, frameCount: 40 },
-    { id: 'thinknet', name: 'ThinkNet', folder: 'C_thinknet', startProgress: 0.375, endProgress: 0.5, frameCount: 40 },
-    { id: 'bash', name: 'Bash Agent', folder: 'D_bash', startProgress: 0.5, endProgress: 0.625, frameCount: 40 },
-    { id: 'mmtab', name: 'MMTab', folder: 'A_hero', startProgress: 0.625, endProgress: 0.75, frameCount: 40 },
-    { id: 'skills', name: 'Skills', folder: 'F_skills', startProgress: 0.75, endProgress: 0.875, frameCount: 40 },
-    { id: 'education', name: 'Education', folder: 'E_mmtab', startProgress: 0.875, endProgress: 1.0, frameCount: 40 },
+    { id: 'hero', name: 'Home', folder: 'A_hero', startProgress: 0, endProgress: SECTION_STEP, frameCount: 40 },
+    { id: 'about', name: 'About', folder: 'G_avatar', startProgress: SECTION_STEP, endProgress: SECTION_STEP * 2, frameCount: 40 },
+    { id: 'experience', name: 'Experience', folder: 'B_experience', startProgress: SECTION_STEP * 2, endProgress: SECTION_STEP * 3, frameCount: 40 },
+    { id: 'asusim', name: 'ASU Simulator', folder: 'H_asusim', startProgress: SECTION_STEP * 3, endProgress: SECTION_STEP * 4, frameCount: 40 },
+    { id: 'thinknet', name: 'ThinkNet', folder: 'C_thinknet', startProgress: SECTION_STEP * 4, endProgress: SECTION_STEP * 5, frameCount: 40 },
+    { id: 'bash', name: 'Open Source', folder: 'D_bash', startProgress: SECTION_STEP * 5, endProgress: SECTION_STEP * 6, frameCount: 40 },
+    { id: 'mmtab', name: 'KnowledgeMCP', folder: 'E_mmtab', startProgress: SECTION_STEP * 6, endProgress: SECTION_STEP * 7, frameCount: 40 },
+    { id: 'skills', name: 'Skills', folder: 'F_skills', startProgress: SECTION_STEP * 7, endProgress: SECTION_STEP * 8, frameCount: 40 },
+    { id: 'education', name: 'Contact', folder: 'A_hero', startProgress: SECTION_STEP * 8, endProgress: 1.0, frameCount: 40 },
 ];
 
 export function getFramePath(folder: string, frameIndex: number): string {
@@ -69,12 +71,6 @@ export function useScrollSequence() {
     const rafRef = useRef<number | null>(null);
 
     useEffect(() => {
-        // Force scroll to top on initial mount to prevent browser scroll restoration
-        if ('scrollRestoration' in history) {
-            history.scrollRestoration = 'manual';
-        }
-        window.scrollTo(0, 0);
-
         const handleScroll = () => {
             if (rafRef.current) {
                 cancelAnimationFrame(rafRef.current);

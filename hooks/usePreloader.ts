@@ -21,71 +21,67 @@ export function usePreloader() {
     const imagesRef = useRef<Map<string, HTMLImageElement>>(new Map());
 
     useEffect(() => {
-        // Force scroll to top immediately - runs before images load
-        if ('scrollRestoration' in history) {
-            history.scrollRestoration = 'manual';
-        }
-        window.scrollTo(0, 0);
+        const loadImage = (src: string): Promise<void> => {
+            return new Promise((resolve) => {
+                const img = new Image();
+                img.onload = () => {
+                    imagesRef.current.set(src, img);
+                    resolve();
+                };
+                img.onerror = () => resolve();
+                img.src = src;
+            });
+        };
 
         const loadImages = async () => {
-            const allFramePaths: string[] = [];
-
-            // Collect all frame paths
-            for (const section of SECTIONS) {
+            // Phase 1: Load first two sections (hero + about) to unblock the page
+            const criticalSections = SECTIONS.slice(0, 2);
+            const criticalPaths: string[] = [];
+            for (const section of criticalSections) {
                 for (let i = 0; i < section.frameCount; i++) {
-                    allFramePaths.push(getFramePath(section.folder, i));
+                    criticalPaths.push(getFramePath(section.folder, i));
                 }
             }
 
-            const totalImages = allFramePaths.length;
+            const totalImages = SECTIONS.reduce((sum, s) => sum + s.frameCount, 0);
             let loadedCount = 0;
 
-            const loadImage = (src: string): Promise<HTMLImageElement> => {
-                return new Promise((resolve, reject) => {
-                    const img = new Image();
-                    img.onload = () => {
-                        imagesRef.current.set(src, img);
-                        loadedCount++;
-                        setState(prev => ({
-                            ...prev,
-                            progress: loadedCount / totalImages,
-                            loadedImages: new Map(imagesRef.current),
-                        }));
-                        resolve(img);
-                    };
-                    img.onerror = () => {
-                        loadedCount++;
-                        setState(prev => ({
-                            ...prev,
-                            progress: loadedCount / totalImages,
-                        }));
-                        // Resolve anyway to continue loading other images
-                        resolve(img);
-                    };
-                    img.src = src;
-                });
-            };
-
-            try {
-                // Load images in batches for better performance
-                const batchSize = 10;
-                for (let i = 0; i < allFramePaths.length; i += batchSize) {
-                    const batch = allFramePaths.slice(i, i + batchSize);
-                    await Promise.all(batch.map(loadImage));
-                }
-
-                setState(prev => ({
-                    ...prev,
-                    isLoading: false,
-                    loadedImages: new Map(imagesRef.current),
-                }));
-            } catch (error) {
-                setState(prev => ({
-                    ...prev,
-                    isLoading: false,
-                    error: 'Failed to load some images',
-                }));
+            // Load critical frames in batches of 15
+            for (let i = 0; i < criticalPaths.length; i += 15) {
+                const batch = criticalPaths.slice(i, i + 15);
+                await Promise.all(batch.map(loadImage));
+                loadedCount += batch.length;
+                setState(prev => ({ ...prev, progress: loadedCount / totalImages }));
             }
+
+            // Unblock the page
+            setState(prev => ({
+                ...prev,
+                isLoading: false,
+                loadedImages: new Map(imagesRef.current),
+            }));
+
+            // Phase 2: Load remaining sections in background
+            const remainingSections = SECTIONS.slice(2);
+            const remainingPaths: string[] = [];
+            for (const section of remainingSections) {
+                for (let i = 0; i < section.frameCount; i++) {
+                    remainingPaths.push(getFramePath(section.folder, i));
+                }
+            }
+
+            for (let i = 0; i < remainingPaths.length; i += 20) {
+                const batch = remainingPaths.slice(i, i + 20);
+                await Promise.all(batch.map(loadImage));
+                loadedCount += batch.length;
+            }
+
+            // Final sync
+            setState(prev => ({
+                ...prev,
+                progress: 1,
+                loadedImages: new Map(imagesRef.current),
+            }));
         };
 
         loadImages();

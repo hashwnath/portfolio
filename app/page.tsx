@@ -9,6 +9,7 @@ import SectionLabel from '@/components/SectionLabel';
 import LoadingScreen from '@/components/LoadingScreen';
 import ScrollIndicator from '@/components/ScrollIndicator';
 import BurgerMenu from '@/components/BurgerMenu';
+import TopBar from '@/components/TopBar';
 
 export default function Home() {
   const { scrollProgress, currentSection, currentFrameIndex, sectionIndex, totalSections } = useScrollSequence();
@@ -54,23 +55,21 @@ export default function Home() {
         {/* Section Content Overlays */}
         <SectionContent
           currentSection={currentSection}
-          scrollProgress={scrollProgress}
         />
 
         {/* Scroll Indicator */}
         {scrollProgress < 0.03 && <ScrollIndicator />}
 
         {/* Progress Bar */}
-        <div className="fixed top-0 left-0 w-full h-[2px] z-50">
-          <div className="absolute inset-0 bg-white/[0.02]" />
+        <div className="fixed top-0 left-0 w-full h-[1.5px] z-50">
           <div
-            className="h-full bg-gradient-to-r from-purple-500 via-violet-400 to-fuchsia-400 transition-all duration-150 ease-out"
-            style={{
-              width: `${scrollProgress * 100}%`,
-              boxShadow: '0 0 20px rgba(168, 85, 247, 0.5)'
-            }}
+            className="h-full bg-white/60 transition-all duration-150 ease-out"
+            style={{ width: `${scrollProgress * 100}%` }}
           />
         </div>
+
+        {/* Persistent Top Bar — Resume + Contact */}
+        <TopBar />
 
         {/* Burger Menu Navigation */}
         <BurgerMenu currentSection={currentSection} />
@@ -100,24 +99,19 @@ export default function Home() {
 
               {/* Dot */}
               <div className={`
-                relative w-2 h-2 rounded-full transition-all duration-300
+                w-1.5 h-1.5 rounded-full transition-all duration-300
                 ${currentSection.id === section.id
-                  ? 'bg-gradient-to-r from-purple-400 to-pink-400 scale-125'
-                  : 'bg-white/20 group-hover:bg-white/40 group-hover:scale-110'
+                  ? 'bg-white scale-125'
+                  : 'bg-white/20 group-hover:bg-white/40'
                 }
-              `}>
-                {/* Active glow */}
-                {currentSection.id === section.id && (
-                  <div className="absolute inset-0 rounded-full bg-purple-400/50 animate-ping" />
-                )}
-              </div>
+              `} />
             </button>
           ))}
         </nav>
       </div>
 
       {/* Scroll Container - Fixed height for smooth scrolling */}
-      <div className="h-[800vh]" />
+      <div className="h-[900vh]" />
     </div>
   );
 }
