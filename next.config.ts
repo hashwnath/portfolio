@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: 'export',
+  images: {
+    unoptimized: true,
+  },
   experimental: {
-    // Disable automatic scroll restoration so we can control it manually
     scrollRestoration: true,
   },
 };
