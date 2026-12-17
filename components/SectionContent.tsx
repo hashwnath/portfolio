@@ -152,9 +152,10 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
 
             {/* Skills — vault */}
             <OverlayText isVisible={currentSection.id === 'skills'} alignment="bottom-left">
-                <div className="flex flex-wrap gap-3 mb-4">
-                    <span className="border border-white/30 bg-white/5 px-4 py-1.5 rounded-full text-sm text-white/80 font-medium">Microsoft AI Solutions Architect</span>
-                    <span className="border border-white/30 bg-white/5 px-4 py-1.5 rounded-full text-sm text-white/80 font-medium">GitHub Agentic AI Developer</span>
+                <p className="font-mono text-xs text-white/40 tracking-wider uppercase mb-2">Certifications (2026)</p>
+                <div className="flex flex-wrap gap-3 mb-5">
+                    <span className="border border-white/30 bg-white/5 px-4 py-1.5 rounded-full text-sm text-white/80 font-medium">Microsoft AI Solutions Architect · AB-100</span>
+                    <span className="border border-white/30 bg-white/5 px-4 py-1.5 rounded-full text-sm text-white/80 font-medium">GitHub Agentic AI Developer · GH-600</span>
                 </div>
                 <div className="grid grid-cols-2 gap-x-10 gap-y-3">
                     <div>
