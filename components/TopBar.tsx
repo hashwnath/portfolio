@@ -3,7 +3,7 @@
 import { GitHubIcon, LinkedInIcon, EmailIcon } from './OverlayText';
 
 const LINKS = {
-    email: 'hashwanth@outlook.com',
+    email: 'hsuthara@asu.edu',
     linkedin: 'https://linkedin.com/in/sutharapuhashwanth',
     github: 'https://github.com/hashwnath',
     resume: '/Hashwanth_Sutharapu_Resume.pdf',
