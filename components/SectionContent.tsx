@@ -32,7 +32,7 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
             {/* Hero — server room */}
             <OverlayText isVisible={currentSection.id === 'hero'} alignment="bottom-left">
                 <Headline>Hashwanth Sutharapu</Headline>
-                <Subheadline>SDE building multi-agent AI systems at MAQ Software (Microsoft Partner), Redmond WA</Subheadline>
+                <Subheadline>Software engineer, AI agents &amp; infrastructure. Currently at MAQ Software, Redmond.</Subheadline>
                 <div className="flex gap-3 mt-4">
                     <a href={LINKS.github} target="_blank" rel="noopener noreferrer" className="text-white/50 hover:text-white transition-colors"><GitHubIcon /></a>
                     <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-white/50 hover:text-white transition-colors"><LinkedInIcon /></a>
@@ -45,15 +45,15 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                 <div className="flex flex-wrap gap-8 md:gap-10 items-end">
                     <div>
                         <p className="font-mono text-4xl md:text-5xl font-bold text-white">500+</p>
-                        <p className="text-sm text-white/50 mt-1">enterprise users, 25% less cognitive load</p>
+                        <p className="text-sm text-white/50 mt-1">enterprise users served daily</p>
                     </div>
                     <div>
-                        <p className="font-mono text-4xl md:text-5xl font-bold text-white">1K+</p>
-                        <p className="text-sm text-white/50 mt-1">req/min MCP server, 99.9% uptime</p>
+                        <p className="font-mono text-4xl md:text-5xl font-bold text-white">99.9%</p>
+                        <p className="text-sm text-white/50 mt-1">uptime on production MCP infra</p>
                     </div>
                     <div>
                         <p className="font-mono text-4xl md:text-5xl font-bold text-white">49</p>
-                        <p className="text-sm text-white/50 mt-1">PRs across 30+ repos (40K+ star projects)</p>
+                        <p className="text-sm text-white/50 mt-1">PRs merged into top OSS projects</p>
                     </div>
                 </div>
             </OverlayText>
@@ -65,30 +65,27 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                     <div>
                         <div className="flex items-baseline gap-3">
                             <p className="text-white text-xl font-medium">MAQ Software</p>
-                            <p className="text-white/30 text-sm">2025, Redmond</p>
+                            <p className="text-white/30 text-xs font-mono uppercase tracking-wider">Microsoft Partner · Redmond · 2025</p>
                         </div>
-                        <p className="text-white/40 text-xs font-mono uppercase tracking-wider mb-1.5">Software Development Engineer</p>
-                        <div className="space-y-1 text-white/65 text-sm">
-                            <p><span className="text-white font-medium">500+ users</span> on multi-agent NL2SQL, cognitive load down 25%</p>
-                            <p><span className="text-white font-medium">1K+ req/min</span> MCP Server, 99.9% uptime, 3+ teams onboarded</p>
-                            <p><span className="text-white font-medium">4000 → 2500 tokens</span> LLM inference optimized under 10x load</p>
+                        <div className="space-y-1 mt-2 text-white/65 text-sm">
+                            <p>Cut analyst cognitive load <span className="text-white font-semibold">25%</span> with AI agents serving <span className="text-white font-semibold">500+ enterprise users</span></p>
+                            <p>Built the MCP server behind it all — <span className="text-white font-semibold">1K+ req/min</span>, three teams, zero downtime</p>
+                            <p>Shrunk LLM costs by optimizing inference from <span className="text-white font-semibold">4000 → 2500 tokens</span> at 10x load</p>
                         </div>
                     </div>
                     <div>
                         <div className="flex items-baseline gap-3">
                             <p className="text-white/85 text-lg">MAQ Software</p>
-                            <p className="text-white/25 text-sm">2024, Redmond</p>
+                            <p className="text-white/25 text-xs font-mono uppercase tracking-wider">Intern · Redmond · 2024</p>
                         </div>
-                        <p className="text-white/35 text-xs font-mono uppercase tracking-wider mb-1.5">SDE Intern</p>
-                        <p className="text-white/55 text-sm"><span className="text-white/80 font-medium">+25% report interaction</span> · zero-downtime fiscal year transition on Azure Synapse</p>
+                        <p className="text-white/55 text-sm mt-1.5">Drove <span className="text-white/80 font-semibold">+25% report engagement</span> with zero-downtime data pipeline migration</p>
                     </div>
                     <div>
                         <div className="flex items-baseline gap-3">
                             <p className="text-white/85 text-lg">Arizona State University</p>
-                            <p className="text-white/25 text-sm">2023-2025, Tempe</p>
+                            <p className="text-white/25 text-xs font-mono uppercase tracking-wider">GTA · Tempe · 2023-25</p>
                         </div>
-                        <p className="text-white/35 text-xs font-mono uppercase tracking-wider mb-1.5">Graduate Teaching Assistant</p>
-                        <p className="text-white/55 text-sm"><span className="text-white/80 font-medium">200+ students</span> CSE 578: Data Visualization · <span className="text-white/80 font-medium">50+ students</span> shipped POC builds at AI workshops</p>
+                        <p className="text-white/55 text-sm mt-1.5">Taught <span className="text-white/80 font-semibold">200+ students</span> data visualization · mentored <span className="text-white/80 font-semibold">50+</span> through AI workshops to shipped POCs</p>
                     </div>
                 </div>
             </OverlayText>
@@ -98,9 +95,10 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                 <p className="font-mono text-[10px] text-white/30 mb-2">01</p>
                 <ProjectName>ASU Simulator</ProjectName>
                 <Description>
-                    Walkable 3D campus from OpenStreetMap + USGS + GTFS, baked at build time.
-                    434 KB critical path on phone. Playwright tests + load budgets in CI.
+                    Turned public geo data into a playable 3D campus — runs entirely in the browser,
+                    no backend. Loads in under 434 KB on phone, CI-enforced.
                 </Description>
+                <p className="text-xs text-white/35 mt-1">TypeScript · three.js · OpenStreetMap · USGS · GTFS</p>
                 <div className="flex gap-3 mt-3">
                     <ActionButton href={LINKS.asusim} primary>Play it</ActionButton>
                     <ActionButton href={LINKS.asusimRepo}>GitHub</ActionButton>
@@ -112,9 +110,10 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                 <p className="font-mono text-[10px] text-white/30 mb-2">02</p>
                 <ProjectName>ThinkNet</ProjectName>
                 <Description>
-                    8 AI agents coordinating in real time via LangGraph + AWS Bedrock.
-                    Parallel web crawling through Firecrawl MCP, auto-cited sources.
+                    Deep research that would take a human hours, done in minutes.
+                    8 agents crawl, synthesize, and cite sources in parallel.
                 </Description>
+                <p className="text-xs text-white/35 mt-1">LangGraph · AWS Bedrock · Firecrawl MCP</p>
                 <div className="mt-3">
                     <ActionButton href={LINKS.thinknetRepo}>GitHub</ActionButton>
                 </div>
@@ -125,10 +124,11 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                 <p className="font-mono text-[10px] text-white/30 mb-2">03</p>
                 <ProjectName>Open Source</ProjectName>
                 <Description>
-                    Agentic eval skill in GitHub's Awesome Copilot (40K+ stars).
-                    Fixes in Microsoft Agent Framework (14K+ stars).
-                    49 PRs across 30+ repos: CopilotKit, LanceDB, sqlglot, OpenTelemetry, MCP SDK.
+                    49 PRs merged into 30+ repos people actually use.
+                    Wrote the agentic eval skill for Awesome Copilot (40K+ stars).
+                    Fixed agent message handling in Microsoft Agent Framework (14K+ stars).
                 </Description>
+                <p className="text-xs text-white/35 mt-1">CopilotKit · LanceDB · sqlglot · OpenTelemetry · MCP SDK</p>
                 <div className="mt-3">
                     <ActionButton href={LINKS.github}>View PRs</ActionButton>
                 </div>
@@ -139,9 +139,10 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                 <p className="font-mono text-[10px] text-white/30 mb-2">04</p>
                 <ProjectName>KnowledgeMCP</ProjectName>
                 <Description>
-                    Auto-indexes docs into agent-ready MCP endpoints. Hybrid search + RAG on AWS.
-                    3-4K noisy tokens → 500 grounded tokens.
+                    AI agents hallucinate when context is noisy. This fixes that.
+                    Cuts agent input from 3-4K tokens to 500 grounded ones.
                 </Description>
+                <p className="text-xs text-white/35 mt-1">MCP · RAG · Hybrid Search · AWS</p>
                 <div className="mt-3">
                     <ActionButton href={LINKS.knowledgemcpRepo}>GitHub</ActionButton>
                 </div>
