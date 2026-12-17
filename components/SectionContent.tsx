@@ -42,7 +42,7 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
 
             {/* About — avatar */}
             <OverlayText isVisible={currentSection.id === 'about'} alignment="bottom-left">
-                <div className="flex gap-10 items-end">
+                <div className="flex flex-wrap gap-8 md:gap-10 items-end">
                     <div>
                         <p className="font-mono text-4xl md:text-5xl font-bold text-white">500+</p>
                         <p className="text-sm text-white/50 mt-1">enterprise users on Copilot Studio</p>

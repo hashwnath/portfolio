@@ -15,8 +15,8 @@ export default function TopBar() {
             {/* Left: section counter handled by SectionLabel */}
             <div />
 
-            {/* Right: persistent contact links */}
-            <div className="flex items-center gap-4 pointer-events-auto">
+            {/* Right: persistent contact links — mr-16 clears the burger menu */}
+            <div className="flex items-center gap-4 pointer-events-auto mr-16">
                 <a
                     href={LINKS.resume}
                     target="_blank"
