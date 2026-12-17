@@ -24,9 +24,9 @@ export const SECTIONS: SectionConfig[] = [
     { id: 'asusim', name: 'ASU Simulator', folder: 'H_asusim', startProgress: SECTION_STEP * 3, endProgress: SECTION_STEP * 4, frameCount: 40 },
     { id: 'thinknet', name: 'ThinkNet', folder: 'C_thinknet', startProgress: SECTION_STEP * 4, endProgress: SECTION_STEP * 5, frameCount: 40 },
     { id: 'bash', name: 'Open Source', folder: 'D_bash', startProgress: SECTION_STEP * 5, endProgress: SECTION_STEP * 6, frameCount: 40 },
-    { id: 'mmtab', name: 'KnowledgeMCP', folder: 'E_mmtab', startProgress: SECTION_STEP * 6, endProgress: SECTION_STEP * 7, frameCount: 40 },
+    { id: 'mmtab', name: 'KnowledgeMCP', folder: 'A_hero', startProgress: SECTION_STEP * 6, endProgress: SECTION_STEP * 7, frameCount: 40 },
     { id: 'skills', name: 'Skills', folder: 'F_skills', startProgress: SECTION_STEP * 7, endProgress: SECTION_STEP * 8, frameCount: 40 },
-    { id: 'education', name: 'Contact', folder: 'A_hero', startProgress: SECTION_STEP * 8, endProgress: 1.0, frameCount: 40 },
+    { id: 'education', name: 'Contact', folder: 'E_mmtab', startProgress: SECTION_STEP * 8, endProgress: 1.0, frameCount: 40 },
 ];
 
 export function getFramePath(folder: string, frameIndex: number): string {

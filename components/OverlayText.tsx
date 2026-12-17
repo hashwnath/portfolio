@@ -42,7 +42,7 @@ export default function OverlayText({
         >
             {/* Thin gradient — just enough to separate text from background */}
             <div
-                className="w-full px-10 md:px-20 pb-10 pt-24"
+                className="w-full px-10 md:px-20 pb-14 pt-24"
                 style={{
                     background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.65) 45%, rgba(0,0,0,0.2) 75%, transparent 100%)',
                 }}
