@@ -20,6 +20,7 @@ const LINKS = {
     email: 'hsuthara@asu.edu',
     linkedin: 'https://linkedin.com/in/sutharapuhashwanth',
     github: 'https://github.com/hashwnath',
+    resume: '/Hashwanth_Sutharapu_Resume.pdf',
     asusim: 'https://hashwnath.github.io/asu-simulator/',
     asusimRepo: 'https://github.com/hashwnath/asu-simulator',
     thinknetRepo: 'https://github.com/hashwnath/thinknet',
@@ -33,7 +34,8 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
             <OverlayText isVisible={currentSection.id === 'hero'} alignment="bottom-left">
                 <Headline>Hashwanth Sutharapu</Headline>
                 <Subheadline>Software engineer, AI agents &amp; infrastructure. Currently at MAQ Software, Redmond.</Subheadline>
-                <div className="flex gap-3 mt-4">
+                <div className="flex items-center gap-4 mt-4">
+                    <ActionButton href={LINKS.resume} primary>Resume</ActionButton>
                     <a href={LINKS.github} target="_blank" rel="noopener noreferrer" className="text-white/50 hover:text-white transition-colors"><GitHubIcon /></a>
                     <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-white/50 hover:text-white transition-colors"><LinkedInIcon /></a>
                     <a href={`mailto:${LINKS.email}`} className="text-white/50 hover:text-white transition-colors"><EmailIcon /></a>
@@ -150,39 +152,52 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
 
             {/* Skills — vault */}
             <OverlayText isVisible={currentSection.id === 'skills'} alignment="bottom-left">
-                <p className="font-mono text-xs text-white/40 tracking-widest uppercase mb-4">Skills</p>
+                <div className="flex flex-wrap gap-3 mb-4">
+                    <span className="border border-white/30 bg-white/5 px-4 py-1.5 rounded-full text-sm text-white/80 font-medium">Microsoft AI Solutions Architect</span>
+                    <span className="border border-white/30 bg-white/5 px-4 py-1.5 rounded-full text-sm text-white/80 font-medium">GitHub Agentic AI Developer</span>
+                </div>
                 <div className="grid grid-cols-2 gap-x-10 gap-y-3">
                     <div>
-                        <p className="font-mono text-xs text-white/60 tracking-wider uppercase mb-1">AI</p>
-                        <p className="text-white/80 text-base">MCP, Copilot Studio, Azure AI Foundry, LangChain, LangGraph, RAG</p>
+                        <p className="font-mono text-xs text-white/40 tracking-wider uppercase mb-1">AI &amp; Agents</p>
+                        <p className="text-white/70 text-sm">MCP, Copilot Studio, Azure AI Foundry, LangChain, LangGraph, RAG</p>
                     </div>
                     <div>
-                        <p className="font-mono text-xs text-white/60 tracking-wider uppercase mb-1">Infrastructure</p>
-                        <p className="text-white/80 text-base">AWS, Azure, Docker, Kubernetes, CI/CD</p>
+                        <p className="font-mono text-xs text-white/40 tracking-wider uppercase mb-1">Infrastructure</p>
+                        <p className="text-white/70 text-sm">AWS, Azure, Docker, Kubernetes, CI/CD</p>
                     </div>
                     <div>
-                        <p className="font-mono text-xs text-white/60 tracking-wider uppercase mb-1">Languages</p>
-                        <p className="text-white/80 text-base">Python, C++, Java, JavaScript, TypeScript</p>
+                        <p className="font-mono text-xs text-white/40 tracking-wider uppercase mb-1">Languages</p>
+                        <p className="text-white/70 text-sm">Python, C++, Java, JavaScript, TypeScript</p>
                     </div>
                     <div>
-                        <p className="font-mono text-xs text-white/60 tracking-wider uppercase mb-1">Data</p>
-                        <p className="text-white/80 text-base">Azure Synapse, Microsoft Fabric, CosmosDB, PostgreSQL</p>
+                        <p className="font-mono text-xs text-white/40 tracking-wider uppercase mb-1">Data</p>
+                        <p className="text-white/70 text-sm">Azure Synapse, Microsoft Fabric, CosmosDB, PostgreSQL</p>
                     </div>
-                </div>
-                <p className="font-mono text-xs text-white/60 tracking-wider uppercase mt-5 mb-2">Certifications</p>
-                <div className="flex flex-wrap gap-3 text-sm text-white/50">
-                    <span className="border border-white/20 px-4 py-1.5 rounded-full">Microsoft AI Solutions Architect</span>
-                    <span className="border border-white/20 px-4 py-1.5 rounded-full">GitHub Agentic AI Developer</span>
                 </div>
             </OverlayText>
 
             {/* Education + Contact — ASU desert */}
             <OverlayText isVisible={currentSection.id === 'education'} alignment="bottom-center">
-                <div className="space-y-2">
-                    <p className="text-white text-base font-medium">MS Computer Science, Arizona State University, 2025 (3.93/4)</p>
-                    <p className="text-white/60 text-sm">BTech Information Technology, NIT Jalandhar, 2023</p>
-                    <div className="flex justify-center gap-4 pt-3">
-                        <a href={`mailto:${LINKS.email}`} className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors" title="Email"><EmailIcon /></a>
+                <div className="space-y-3">
+                    <div className="flex justify-center items-baseline gap-6">
+                        <div className="text-center">
+                            <p className="font-mono text-3xl font-bold text-white">3.93</p>
+                            <p className="text-xs text-white/40 mt-0.5">GPA / 4.0</p>
+                        </div>
+                        <div className="text-center">
+                            <p className="text-white text-sm font-medium">MS Computer Science</p>
+                            <p className="text-white/40 text-xs">Arizona State University, 2025</p>
+                        </div>
+                        <div className="text-center">
+                            <p className="text-white/70 text-sm">BTech Information Technology</p>
+                            <p className="text-white/30 text-xs">NIT Jalandhar, 2023</p>
+                        </div>
+                    </div>
+                    <div className="flex justify-center items-center gap-4 pt-2">
+                        <ActionButton href={LINKS.resume} primary>Download Resume</ActionButton>
+                        <ActionButton href={`mailto:${LINKS.email}`}>hsuthara@asu.edu</ActionButton>
+                    </div>
+                    <div className="flex justify-center gap-4 pt-1">
                         <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors" title="LinkedIn"><LinkedInIcon /></a>
                         <a href={LINKS.github} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors" title="GitHub"><GitHubIcon /></a>
                     </div>

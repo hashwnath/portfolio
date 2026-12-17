@@ -44,7 +44,7 @@ export default function OverlayText({
             <div
                 className="w-full px-10 md:px-20 pb-20 pt-24"
                 style={{
-                    background: 'linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.65) 45%, rgba(0,0,0,0.2) 75%, transparent 100%)',
+                    background: 'linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.45) 40%, rgba(0,0,0,0.15) 70%, transparent 100%)',
                 }}
             >
                 <div className={`max-w-3xl ${textAlign} ${contentAlign}`} style={{ textShadow }}>
