@@ -157,7 +157,8 @@ export default function SectionContent({ currentSection }: SectionContentProps) 
                         <p className="text-white/80 text-base">Azure Synapse, Microsoft Fabric, CosmosDB, PostgreSQL</p>
                     </div>
                 </div>
-                <div className="flex flex-wrap gap-3 mt-4 text-sm text-white/50">
+                <p className="font-mono text-xs text-white/60 tracking-wider uppercase mt-5 mb-2">Certifications</p>
+                <div className="flex flex-wrap gap-3 text-sm text-white/50">
                     <span className="border border-white/20 px-4 py-1.5 rounded-full">Microsoft AI Solutions Architect</span>
                     <span className="border border-white/20 px-4 py-1.5 rounded-full">GitHub Agentic AI Developer</span>
                 </div>
