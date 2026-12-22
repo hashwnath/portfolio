@@ -1,0 +1,30 @@
+# Hashwanth Sutharapu
+
+## About
+Software engineer specializing in AI agents and infrastructure. Currently SDE at MAQ Software (Microsoft partner) in Redmond.
+
+## Education
+- MS Computer Science, Arizona State University (3.93/4.0 GPA), 2025
+- BTech Information Technology, NIT Jalandhar, 2023
+
+## Certifications
+- Microsoft AI Solutions Architect (AB-100), 2026
+- GitHub Agentic AI Developer (GH-600), 2026
+
+## Projects
+- ASU Simulator: 3D campus simulator using public geo data, runs in browser under 434 KB. https://hashwnath.github.io/asu-simulator/
+- ThinkNet: Multi-agent deep research system, 8 agents in parallel. https://github.com/hashwnath/thinknet
+- KnowledgeMCP: MCP server that cuts agent input from 3,400 tokens to 500 grounded ones. https://github.com/hashwnath/KnowledgeMCP
+- Open Source: 49 PRs merged into 30+ repos including Awesome Copilot (40K+ stars) and Microsoft Agent Framework (14K+ stars)
+
+## Experience
+- MAQ Software, SDE (2025-present): AI agents serving 500+ enterprise users, MCP server at 1K+ req/min, 99.9% uptime
+- MAQ Software, Intern (2024): +25% report engagement, data pipeline migration
+- Arizona State University, GTA (2023-2025): 200+ students, 50+ mentored through AI workshops
+
+## Links
+- Website: https://hashwanth.com
+- GitHub: https://github.com/hashwnath
+- LinkedIn: https://linkedin.com/in/sutharapuhashwanth
+- Email: hi@hashwanth.com
+- Resume: https://hashwanth.com/Hashwanth_Sutharapu_Resume.pdf
