@@ -76,12 +76,22 @@ export default function Home() {
           className="min-h-screen flex flex-col justify-center px-6 md:px-12 pt-20"
         >
           <div className="max-w-3xl mx-auto w-full">
-            <p className="text-sm text-white/40 font-mono mb-4">
-              Now: Building multi-agent eval systems. Open to SDE roles in AI infra.
-            </p>
-            <h1 className="font-display text-5xl md:text-6xl lg:text-7xl text-white mb-4">
-              Hashwanth Sutharapu
-            </h1>
+            <div className="flex items-start gap-6 mb-6">
+              <div className="flex-1">
+                <p className="text-sm text-white/40 font-mono mb-4">
+                  Now: Building multi-agent eval systems. Open to SDE roles in AI infra.
+                </p>
+                <h1 className="font-display text-5xl md:text-6xl lg:text-7xl text-white">
+                  Hashwanth Sutharapu
+                </h1>
+              </div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/headshot.jpg"
+                alt="Hashwanth Sutharapu, software engineer"
+                className="w-20 h-20 md:w-28 md:h-28 rounded-full object-cover border-2 border-white/10 shrink-0 mt-2"
+              />
+            </div>
             <p className="text-lg md:text-xl text-white/70 max-w-xl mb-8">
               Software engineer, AI agents & infrastructure.
               <br className="hidden md:block" />
