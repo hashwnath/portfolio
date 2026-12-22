@@ -137,8 +137,9 @@ Upgrade hashwanth.com from 58.3 to 90+ on the 48-item recruiter scorecard.
 1. **Blog posts**: Review and approve the 2 drafts in `app/writing/`. Edit voice/details.
 2. **Booking link**: Create cal.com (or Calendly) account, confirm URL is `cal.com/hashwanth`.
 3. **Email forwarding**: Set up Cloudflare email forwarding for hi@hashwanth.com.
-4. **Project images (optional)**: Real screenshots would score higher on C2 and B6.
-5. **OSS star counts**: Verify the numbers in the contribution table are current.
+4. **Certification exam codes**: Hostile reviewer flagged AB-100 and GH-600 as unverifiable against known Microsoft/GitHub cert catalogs (as of mid-2025 training data). If these are real 2026 certs, no action needed. If the codes are wrong, update them in `app/page.tsx` lines 463-470.
+5. **OSS star counts**: Reviewer flagged awesome-copilot (40K+) and microsoft/agent-framework (14K+) as potentially inflated. Verify current numbers.
+6. **Project images (optional)**: Real screenshots would score higher on C2 and B6.
 
 ## How to Run Locally
 ```bash

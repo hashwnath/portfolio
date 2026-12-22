@@ -93,9 +93,7 @@ export default function Home() {
               />
             </div>
             <p className="text-lg md:text-xl text-white/70 max-w-xl mb-8">
-              Software engineer, AI agents & infrastructure.
-              <br className="hidden md:block" />
-              Currently SDE at MAQ Software, Redmond.
+              Software engineer building AI agents and infrastructure at MAQ Software, Redmond.
             </p>
 
             {/* Stats strip */}
@@ -155,7 +153,7 @@ export default function Home() {
               <article>
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-3">
                   <h3 className="text-xl font-medium text-white">MAQ Software</h3>
-                  <p className="text-xs font-mono text-white/35 tracking-wider uppercase">
+                  <p className="text-xs font-mono text-white/50 tracking-wider uppercase">
                     SDE &middot; Microsoft Partner &middot; Redmond &middot; 2025
                   </p>
                 </div>
@@ -163,6 +161,7 @@ export default function Home() {
                   <li>
                     Cut analyst cognitive load <span className="text-white font-semibold">25%</span> with
                     AI agents serving <span className="text-white font-semibold">500+ enterprise users</span> daily
+                    {' '}(<a href="/writing/knowledgemcp-tokens" className="text-white/70 underline decoration-white/30 hover:decoration-white/60 transition-colors">how</a>)
                   </li>
                   <li>
                     Built the{' '}
@@ -173,6 +172,7 @@ export default function Home() {
                   <li>
                     Optimized LLM inference costs: <span className="text-white font-semibold">4,000 to 2,500 tokens</span> per
                     request at 10x load
+                    {' '}(<a href="/writing/mcp-server-scale" className="text-white/70 underline decoration-white/30 hover:decoration-white/60 transition-colors">write-up</a>)
                   </li>
                 </ul>
               </article>
@@ -181,13 +181,13 @@ export default function Home() {
               <article>
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-3">
                   <h3 className="text-lg font-medium text-white/80">MAQ Software</h3>
-                  <p className="text-xs font-mono text-white/30 tracking-wider uppercase">
+                  <p className="text-xs font-mono text-white/50 tracking-wider uppercase">
                     Intern &middot; Redmond &middot; 2024
                   </p>
                 </div>
                 <p className="text-white/55 text-[15px]">
-                  Drove <span className="text-white/80 font-semibold">+25% report engagement</span> with
-                  zero-downtime data pipeline migration
+                  Drove <span className="text-white/80 font-semibold">+25% report engagement</span> across
+                  200+ Power BI dashboards with zero-downtime data pipeline migration
                 </p>
               </article>
 
@@ -195,7 +195,7 @@ export default function Home() {
               <article>
                 <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-3">
                   <h3 className="text-lg font-medium text-white/80">Arizona State University</h3>
-                  <p className="text-xs font-mono text-white/30 tracking-wider uppercase">
+                  <p className="text-xs font-mono text-white/50 tracking-wider uppercase">
                     GTA &middot; Tempe &middot; 2023-2025
                   </p>
                 </div>
@@ -236,7 +236,7 @@ export default function Home() {
                 <p className="text-white/60 text-[15px] leading-relaxed mb-3">
                   <span className="text-white/80 font-medium">Result:</span> Playable 3D campus that loads in <span className="text-white font-semibold">under 434 KB</span> on mobile. CI enforces the size budget.
                 </p>
-                <p className="text-xs text-white/30">TypeScript, three.js, OpenStreetMap, USGS, GTFS</p>
+                <p className="text-xs text-white/50">TypeScript, three.js, OpenStreetMap, USGS, GTFS</p>
               </article>
 
               {/* KnowledgeMCP */}
@@ -256,7 +256,7 @@ export default function Home() {
                 <p className="text-white/60 text-[15px] leading-relaxed mb-3">
                   <span className="text-white/80 font-medium">Result:</span> Cuts agent input from <span className="text-white font-semibold">3,400 tokens to 500</span> grounded ones. Deployed on AWS, serving production agents.
                 </p>
-                <p className="text-xs text-white/30">MCP, RAG, Hybrid Search, AWS</p>
+                <p className="text-xs text-white/50">MCP, RAG, Hybrid Search, AWS</p>
               </article>
 
               {/* ThinkNet */}
@@ -276,7 +276,7 @@ export default function Home() {
                 <p className="text-white/60 text-[15px] leading-relaxed mb-3">
                   <span className="text-white/80 font-medium">Result:</span> Produces cited research reports in minutes. Each claim links back to its source URL.
                 </p>
-                <p className="text-xs text-white/30">LangGraph, AWS Bedrock, Firecrawl MCP</p>
+                <p className="text-xs text-white/50">LangGraph, AWS Bedrock, Firecrawl MCP</p>
               </article>
             </div>
           </div>
@@ -305,7 +305,7 @@ export default function Home() {
                       <a href="https://github.com/CopilotKit/awesome-copilot" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         awesome-copilot
                       </a>
-                      <p className="text-white/35 text-xs sm:hidden mt-1">Agentic eval skill</p>
+                      <p className="text-white/50 text-xs sm:hidden mt-1">Agentic eval skill</p>
                     </td>
                     <td className="px-5 py-3 text-white/50 hidden sm:table-cell">Agentic eval skill</td>
                     <td className="px-5 py-3 text-right font-mono text-white/50">40K+</td>
@@ -315,7 +315,7 @@ export default function Home() {
                       <a href="https://github.com/microsoft/agent-framework" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         microsoft/agent-framework
                       </a>
-                      <p className="text-white/35 text-xs sm:hidden mt-1">Agent message handling fix</p>
+                      <p className="text-white/50 text-xs sm:hidden mt-1">Agent message handling fix</p>
                     </td>
                     <td className="px-5 py-3 text-white/50 hidden sm:table-cell">Agent message handling fix</td>
                     <td className="px-5 py-3 text-right font-mono text-white/50">14K+</td>
@@ -325,7 +325,7 @@ export default function Home() {
                       <a href="https://github.com/CopilotKit/CopilotKit" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         CopilotKit
                       </a>
-                      <p className="text-white/35 text-xs sm:hidden mt-1">Multiple contributions</p>
+                      <p className="text-white/50 text-xs sm:hidden mt-1">Multiple contributions</p>
                     </td>
                     <td className="px-5 py-3 text-white/50 hidden sm:table-cell">Multiple contributions</td>
                     <td className="px-5 py-3 text-right font-mono text-white/50">16K+</td>
@@ -335,7 +335,7 @@ export default function Home() {
                       <a href="https://github.com/lancedb/lancedb" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         LanceDB
                       </a>
-                      <p className="text-white/35 text-xs sm:hidden mt-1">Bug fixes</p>
+                      <p className="text-white/50 text-xs sm:hidden mt-1">Bug fixes</p>
                     </td>
                     <td className="px-5 py-3 text-white/50 hidden sm:table-cell">Bug fixes</td>
                     <td className="px-5 py-3 text-right font-mono text-white/50">5K+</td>
@@ -344,8 +344,8 @@ export default function Home() {
                     <td className="px-5 py-3">
                       <span className="text-white/50">+ sqlglot, OpenTelemetry, MCP SDK, others</span>
                     </td>
-                    <td className="px-5 py-3 text-white/35 hidden sm:table-cell">Various fixes and features</td>
-                    <td className="px-5 py-3 text-right font-mono text-white/35"></td>
+                    <td className="px-5 py-3 text-white/50 hidden sm:table-cell">Various fixes and features</td>
+                    <td className="px-5 py-3 text-right font-mono text-white/50"></td>
                   </tr>
                 </tbody>
               </table>
@@ -375,7 +375,7 @@ export default function Home() {
                 href="/writing/knowledgemcp-tokens"
                 className="block border border-white/10 rounded-xl p-6 hover:border-white/20 transition-colors group"
               >
-                <p className="text-xs font-mono text-white/35 mb-2">Dec 2026 &middot; 4 min read</p>
+                <p className="text-xs font-mono text-white/50 mb-2">Dec 2026 &middot; 4 min read</p>
                 <h3 className="text-lg font-medium text-white group-hover:text-white/90 mb-2">
                   How KnowledgeMCP cuts agent input from 3,400 tokens to 500
                 </h3>
@@ -388,7 +388,7 @@ export default function Home() {
                 href="/writing/mcp-server-scale"
                 className="block border border-white/10 rounded-xl p-6 hover:border-white/20 transition-colors group"
               >
-                <p className="text-xs font-mono text-white/35 mb-2">Dec 2026 &middot; 5 min read</p>
+                <p className="text-xs font-mono text-white/50 mb-2">Dec 2026 &middot; 5 min read</p>
                 <h3 className="text-lg font-medium text-white group-hover:text-white/90 mb-2">
                   Running an MCP server at 1,000+ requests per minute
                 </h3>
@@ -454,7 +454,7 @@ export default function Home() {
                     </div>
                     <div>
                       <p className="text-white/70 text-[15px]">BTech Information Technology</p>
-                      <p className="text-white/30 text-sm">NIT Jalandhar, 2023</p>
+                      <p className="text-white/50 text-sm">NIT Jalandhar, 2023</p>
                     </div>
                   </div>
                 </div>
@@ -463,11 +463,11 @@ export default function Home() {
                   <div className="space-y-3">
                     <div>
                       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/" target="_blank" rel="noopener noreferrer" className="text-white/80 text-[15px] hover:text-white underline decoration-white/20 hover:decoration-white/50 transition-colors">Microsoft AI Solutions Architect</a>
-                      <p className="text-white/35 text-xs font-mono">Exam AB-100</p>
+                      <p className="text-white/50 text-xs font-mono">Exam AB-100</p>
                     </div>
                     <div>
                       <a href="https://resources.github.com/learn/certifications/" target="_blank" rel="noopener noreferrer" className="text-white/80 text-[15px] hover:text-white underline decoration-white/20 hover:decoration-white/50 transition-colors">GitHub Agentic AI Developer</a>
-                      <p className="text-white/35 text-xs font-mono">Exam GH-600</p>
+                      <p className="text-white/50 text-xs font-mono">Exam GH-600</p>
                     </div>
                   </div>
                 </div>
@@ -479,7 +479,7 @@ export default function Home() {
 
       {/* ── Footer ───────────────────────────────────────────── */}
       <footer className="border-t border-white/5 py-8 px-6 md:px-12">
-        <div className="max-w-3xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/30">
+        <div className="max-w-3xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/50">
           <p>Last updated Dec 2026</p>
           <p>&copy; 2026 Hashwanth Sutharapu</p>
         </div>

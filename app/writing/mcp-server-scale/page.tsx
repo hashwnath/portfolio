@@ -21,7 +21,7 @@ export default function Post() {
 
       <main className="max-w-3xl mx-auto px-6 md:px-12 py-16 md:py-24">
         <article>
-          <p className="text-xs font-mono text-white/35 mb-4">Dec 2026 &middot; 5 min read</p>
+          <p className="text-xs font-mono text-white/50 mb-4">Dec 2026 &middot; 5 min read</p>
           <h1 className="font-display text-3xl md:text-4xl text-white mb-8">
             Running an MCP server at 1,000+ requests per minute
           </h1>
