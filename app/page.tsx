@@ -165,7 +165,9 @@ export default function Home() {
                     AI agents serving <span className="text-white font-semibold">500+ enterprise users</span> daily
                   </li>
                   <li>
-                    Built the MCP server behind it: <span className="text-white font-semibold">1K+ req/min</span>,
+                    Built the{' '}
+                    <a href={LINKS.knowledgemcpRepo} target="_blank" rel="noopener noreferrer" className="text-white underline decoration-white/30 hover:decoration-white/60 transition-colors">MCP server</a>{' '}
+                    behind it: <span className="text-white font-semibold">1K+ req/min</span>,
                     three teams, <span className="text-white font-semibold">99.9% uptime</span>
                   </li>
                   <li>
@@ -460,11 +462,11 @@ export default function Home() {
                   <h3 className="text-sm font-mono text-white/40 uppercase tracking-wider mb-3">Certifications (2026)</h3>
                   <div className="space-y-3">
                     <div>
-                      <p className="text-white/80 text-[15px]">Microsoft AI Solutions Architect</p>
+                      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/" target="_blank" rel="noopener noreferrer" className="text-white/80 text-[15px] hover:text-white underline decoration-white/20 hover:decoration-white/50 transition-colors">Microsoft AI Solutions Architect</a>
                       <p className="text-white/35 text-xs font-mono">Exam AB-100</p>
                     </div>
                     <div>
-                      <p className="text-white/80 text-[15px]">GitHub Agentic AI Developer</p>
+                      <a href="https://resources.github.com/learn/certifications/" target="_blank" rel="noopener noreferrer" className="text-white/80 text-[15px] hover:text-white underline decoration-white/20 hover:decoration-white/50 transition-colors">GitHub Agentic AI Developer</a>
                       <p className="text-white/35 text-xs font-mono">Exam GH-600</p>
                     </div>
                   </div>

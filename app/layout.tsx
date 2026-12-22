@@ -35,6 +35,16 @@ export const metadata: Metadata = {
       "SDE at MAQ Software building AI agents and infrastructure. 500+ enterprise users, 49 PRs merged into 30+ OSS repos.",
     type: "website",
     url: "https://hashwanth.com",
+    images: [{ url: "https://hashwanth.com/headshot.jpg", width: 400, height: 400, alt: "Hashwanth Sutharapu" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Hashwanth Sutharapu, Software Engineer, AI Agents and Infrastructure",
+    description: "SDE at MAQ Software building AI agents and infrastructure.",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
   alternates: {
     canonical: "https://hashwanth.com",
