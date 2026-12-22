@@ -16,7 +16,7 @@ export default function Nav() {
   return (
     <header className="fixed top-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-white/5">
       <nav
-        className="max-w-5xl mx-auto flex items-center justify-between px-6 md:px-12 h-16"
+        className="max-w-4xl mx-auto flex items-center justify-between px-6 md:px-12 h-16"
         aria-label="Main navigation"
       >
         <a href="#hero" className="text-sm font-medium text-white/90 hover:text-white transition-colors">

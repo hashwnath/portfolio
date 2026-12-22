@@ -122,6 +122,14 @@ Upgrade hashwanth.com from 58.3 to 90+ on the 48-item recruiter scorecard.
 - [x] Cert links to Microsoft Learn + GitHub certs page (B3)
 - [x] MCP server linked to KnowledgeMCP repo in experience (B3)
 - [x] Headshot added (B6)
+- [x] **Round 2:** Fixed CSS cascade bug: moved all custom styles into `@layer base` so Tailwind utilities win (E2, F1, F2)
+- [x] **Round 2:** Removed hero `min-h-screen`, changed to content-fit height (A5, E3)
+- [x] **Round 2:** Widened content container from max-w-3xl to max-w-4xl, aligned nav (E2)
+- [x] **Round 2:** Updated "Now" and "Get in touch" to "Open to SDE, forward deployed, and applied AI roles" (2.5)
+- [x] **Round 2:** Clarified token number claims: experience = per-request payload, KnowledgeMCP = RAG context (2.4)
+- [x] **Round 2:** OSS table rows now link to per-repo merged PR searches, not just repo pages (2.7)
+- [x] **Round 2:** Added Playwright screenshot pipeline for visual eval (section 3)
+- [x] **Round 2:** Production build screenshots committed to docs/screenshots/round-2-prod/
 
 ## Decisions Made
 1. **Removed all frame images and video**: 27 MB of AI-generated video frames replaced by clean typographic design.
@@ -140,6 +148,7 @@ Upgrade hashwanth.com from 58.3 to 90+ on the 48-item recruiter scorecard.
 4. **Certification exam codes**: Hostile reviewer flagged AB-100 and GH-600 as unverifiable against known Microsoft/GitHub cert catalogs (as of mid-2025 training data). If these are real 2026 certs, no action needed. If the codes are wrong, update them in `app/page.tsx` lines 463-470.
 5. **OSS star counts**: Reviewer flagged awesome-copilot (40K+) and microsoft/agent-framework (14K+) as potentially inflated. Verify current numbers.
 6. **Project images (optional)**: Real screenshots would score higher on C2 and B6.
+7. **4th project (optional)**: Currently 3 featured projects. If you want a 4th, let me know which one.
 
 ## How to Run Locally
 ```bash
@@ -148,6 +157,26 @@ npm install
 npm run dev
 # Open http://localhost:3000
 ```
+
+## Round 2: What went wrong and how the eval now catches it
+
+**Root cause:** globals.css had `* { box-sizing: border-box; margin: 0; padding: 0; }` as unlayered CSS. In Tailwind v4, all utilities live inside `@layer utilities`. Unlayered CSS always beats layered CSS in the cascade, so every Tailwind padding, margin, and spacing utility was silently overridden. The site compiled and built without errors, but rendered with zero margins, zero button padding, and zero section spacing.
+
+**Why the self-eval missed it:** Round 1 scored from source code (checking that classes like `px-6`, `py-3`, `mx-auto` existed in JSX) without ever visually verifying the rendered output. The classes were correct; the CSS pipeline was broken.
+
+**How the eval now catches it:**
+1. Every round runs `next build` then `next start` (production, not dev) and takes Playwright screenshots at 1920, 1440, 1024, 768, 390, 360 px.
+2. Section-level screenshots at 1440 and 390 px for each section.
+3. Screenshots saved to `docs/screenshots/round-N/` and committed.
+4. Visual checklist verified from screenshots before scoring:
+   - Content centered with equal side margins at 1440 and 1920 px
+   - No text or button touching the viewport edge at any width
+   - Every button and pill has visible inner padding
+   - Clear spacing above and below every section heading
+   - Nav fully visible or collapsed into a working menu at every width
+   - No blank gap larger than one section spacing
+   - No overlapping or clipped text anywhere
+5. Screenshot scripts at `scripts/screenshots.mjs` and `scripts/screenshots-prod.mjs`.
 
 ## Archive & Rollback
 - **Archive branch**: `archive/site-v1-dec-2026`

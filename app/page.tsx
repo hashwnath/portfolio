@@ -73,13 +73,13 @@ export default function Home() {
         {/* ── Hero ─────────────────────────────────────────────── */}
         <section
           id="hero"
-          className="min-h-screen flex flex-col justify-center px-6 md:px-12 pt-20"
+          className="flex flex-col justify-center px-6 md:px-12 pt-28 pb-20 md:pt-36 md:pb-28"
         >
-          <div className="max-w-3xl mx-auto w-full">
+          <div className="max-w-4xl mx-auto w-full">
             <div className="flex items-start gap-6 mb-6">
               <div className="flex-1">
                 <p className="text-sm text-white/40 font-mono mb-4">
-                  Now: Building multi-agent eval systems. Open to SDE roles in AI infra.
+                  Now: Building multi-agent eval systems. Open to SDE, forward deployed, and applied AI roles in AI infra and agents.
                 </p>
                 <h1 className="font-display text-5xl md:text-6xl lg:text-7xl text-white">
                   Hashwanth Sutharapu
@@ -145,7 +145,7 @@ export default function Home() {
 
         {/* ── Experience ───────────────────────────────────────── */}
         <section id="experience" className="py-20 md:py-28 px-6 md:px-12 border-t border-white/5">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-3xl md:text-4xl text-white mb-12">Experience</h2>
 
             <div className="space-y-10">
@@ -170,8 +170,8 @@ export default function Home() {
                     three teams, <span className="text-white font-semibold">99.9% uptime</span>
                   </li>
                   <li>
-                    Optimized LLM inference costs: <span className="text-white font-semibold">4,000 to 2,500 tokens</span> per
-                    request at 10x load
+                    Optimized per-request LLM payload from <span className="text-white font-semibold">4,000 to 2,500 tokens</span> under
+                    10x load via query intent routing
                     {' '}(<a href="/writing/mcp-server-scale" className="text-white/70 underline decoration-white/30 hover:decoration-white/60 transition-colors">write-up</a>)
                   </li>
                 </ul>
@@ -210,7 +210,7 @@ export default function Home() {
 
         {/* ── Projects ─────────────────────────────────────────── */}
         <section id="projects" className="py-20 md:py-28 px-6 md:px-12 border-t border-white/5">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-3xl md:text-4xl text-white mb-12">Projects</h2>
 
             <div className="space-y-8">
@@ -284,7 +284,7 @@ export default function Home() {
 
         {/* ── Open Source ──────────────────────────────────────── */}
         <section id="oss" className="py-20 md:py-28 px-6 md:px-12 border-t border-white/5">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-3xl md:text-4xl text-white mb-4">Open Source</h2>
             <p className="text-white/50 text-[15px] mb-10">
               <span className="text-white font-semibold">49 PRs</span> merged into <span className="text-white font-semibold">30+ repos</span>.
@@ -302,7 +302,7 @@ export default function Home() {
                 <tbody className="divide-y divide-white/5">
                   <tr className="hover:bg-white/[0.02] transition-colors">
                     <td className="px-5 py-3">
-                      <a href="https://github.com/CopilotKit/awesome-copilot" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
+                      <a href="https://github.com/CopilotKit/awesome-copilot/pulls?q=is%3Apr+author%3Ahashwnath+is%3Amerged" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         awesome-copilot
                       </a>
                       <p className="text-white/50 text-xs sm:hidden mt-1">Agentic eval skill</p>
@@ -312,7 +312,7 @@ export default function Home() {
                   </tr>
                   <tr className="hover:bg-white/[0.02] transition-colors">
                     <td className="px-5 py-3">
-                      <a href="https://github.com/microsoft/agent-framework" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
+                      <a href="https://github.com/microsoft/agent-framework/pulls?q=is%3Apr+author%3Ahashwnath+is%3Amerged" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         microsoft/agent-framework
                       </a>
                       <p className="text-white/50 text-xs sm:hidden mt-1">Agent message handling fix</p>
@@ -322,7 +322,7 @@ export default function Home() {
                   </tr>
                   <tr className="hover:bg-white/[0.02] transition-colors">
                     <td className="px-5 py-3">
-                      <a href="https://github.com/CopilotKit/CopilotKit" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
+                      <a href="https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Ahashwnath+is%3Amerged" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         CopilotKit
                       </a>
                       <p className="text-white/50 text-xs sm:hidden mt-1">Multiple contributions</p>
@@ -332,7 +332,7 @@ export default function Home() {
                   </tr>
                   <tr className="hover:bg-white/[0.02] transition-colors">
                     <td className="px-5 py-3">
-                      <a href="https://github.com/lancedb/lancedb" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
+                      <a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3Ahashwnath+is%3Amerged" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">
                         LanceDB
                       </a>
                       <p className="text-white/50 text-xs sm:hidden mt-1">Bug fixes</p>
@@ -367,7 +367,7 @@ export default function Home() {
 
         {/* ── Writing ──────────────────────────────────────────── */}
         <section id="writing" className="py-20 md:py-28 px-6 md:px-12 border-t border-white/5">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-3xl md:text-4xl text-white mb-12">Writing</h2>
 
             <div className="space-y-6">
@@ -402,10 +402,10 @@ export default function Home() {
 
         {/* ── Contact ──────────────────────────────────────────── */}
         <section id="contact" className="py-20 md:py-28 px-6 md:px-12 border-t border-white/5">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <h2 className="font-display text-3xl md:text-4xl text-white mb-4">Get in touch</h2>
             <p className="text-white/50 text-[15px] mb-10">
-              Open to SDE roles in AI infrastructure, agents, and applied ML.
+              Open to SDE, forward deployed, and applied AI roles in AI infra and agents.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 mb-12">
@@ -479,7 +479,7 @@ export default function Home() {
 
       {/* ── Footer ───────────────────────────────────────────── */}
       <footer className="border-t border-white/5 py-8 px-6 md:px-12">
-        <div className="max-w-3xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/50">
+        <div className="max-w-4xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/50">
           <p>Last updated Dec 2026</p>
           <p>&copy; 2026 Hashwanth Sutharapu</p>
         </div>
